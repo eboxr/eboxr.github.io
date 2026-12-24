@@ -1,0 +1,10 @@
+# Files that stay in the repository but are not website pages.
+# Setting `exclude` replaces the GitHub Pages default (CNAME), so it is listed here too.
+exclude:
+  - CNAME
+  - CLAUDE.md
+  - README.md
+  - design-system.md
+  - plan.md
+  - specs.md
+  - team-agent.md
