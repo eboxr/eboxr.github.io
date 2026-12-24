@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#080b10">
+
+  <title>How to Add Loyalty Cards to Apple Wallet on iPhone</title>
+  <meta name="description" content="Four ways to add a loyalty card to Apple Wallet on iPhone: the store’s own button, a photo, by hand in iOS 27, or an app that scans the barcode.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://eboxr.com/card-wallet/add-loyalty-cards-to-apple-wallet.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to Add Loyalty Cards to Apple Wallet on iPhone">
+  <meta property="og:description" content="Four ways to add a loyalty card to Apple Wallet on iPhone: the store’s own button, a photo, by hand in iOS 27, or an app that scans the barcode.">
+  <meta property="og:url" content="https://eboxr.com/card-wallet/add-loyalty-cards-to-apple-wallet.html">
+  <meta property="og:site_name" content="eBoxr">
+  <meta property="og:image" content="https://eboxr.com/assets/images/card-wallet-screenshot.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="How to Add Loyalty Cards to Apple Wallet on iPhone">
+  <meta name="twitter:description" content="Four ways to add a loyalty card to Apple Wallet on iPhone: the store’s own button, a photo, by hand in iOS 27, or an app that scans the barcode.">
+
+  <!-- Google Fonts: Inter (variable, 100-900) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Design system + sub-page styles (order matters: subpage.css overrides .reveal) -->
+  <!-- Bump ?v= on every deploy to bypass browser cache (GitHub Pages: max-age=600). -->
+  <link rel="stylesheet" href="../css/style.css?v=20260714">
+  <link rel="stylesheet" href="../css/subpage.css?v=20260714">
+  <style>
+    .prose ol { margin: 0 0 1.5rem; padding-left: 1.5rem; list-style: decimal; }
+    .prose ol li { margin-bottom: .6rem; padding-left: .25rem; color: var(--text-soft); line-height: 1.65; }
+    .prose .app-store-badge { display: inline-block; margin: .5rem 0 1rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html#card-wallet" aria-label="Rewards Card Wallet — back to eBoxr">
+        <img class="brand-app-icon" src="../assets/images/card-wallet-icon.png" alt="" width="34" height="34">
+        <span class="brand-word">Rewards Card <span>Wallet</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Card Wallet pages">
+        <a href="add-loyalty-cards-to-apple-wallet.html" class="active" aria-current="page">Apple Wallet guide</a>
+        <a href="support.html">Support</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+
+      <a class="header-cta" href="../index.html#home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M19 12H5M11 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Back to eBoxr
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button"
+              aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================== MOBILE NAV ======================== -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="add-loyalty-cards-to-apple-wallet.html" class="active" aria-current="page">Apple Wallet guide</a>
+        <a href="support.html">Support</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="../index.html#home">Back to eBoxr</a>
+  </nav>
+
+  <main id="main" class="subpage-main">
+    <div class="container">
+
+      <!-- ======================== PAGE HEADER ======================== -->
+      <div class="subpage-hero reveal">
+        <img class="app-icon" src="../assets/images/card-wallet-icon.png" alt="Rewards Card Wallet icon" width="64" height="64">
+        <div>
+          <h1 class="subpage-title">How to add loyalty cards to Apple Wallet</h1>
+          <p class="subpage-meta">By <strong>eBoxr</strong>, makers of Rewards Card Wallet. Checked December 24, 2026</p>
+        </div>
+      </div>
+
+      <!-- ======================== CONTENT ======================== -->
+      <div class="prose">
+        <p>There are four ways to add a loyalty card to Apple Wallet. Try the store’s own app or website first. If the store has no Apple Wallet button, you can make a pass yourself in iOS 27, or use an app that scans the barcode.</p>
+
+        <h2 class="reveal">Which way should you use?</h2>
+        <ul>
+          <li><strong>The store has an “Add to Apple Wallet” button:</strong> use <a href="#store">way 1</a>.</li>
+          <li><strong>You have an iPhone 15 Pro, any iPhone 16, or a later model with iOS 27:</strong> use <a href="#photo">way 2</a>.</li>
+          <li><strong>You have iOS 27 and want to type the details yourself:</strong> use <a href="#manual">way 3</a>.</li>
+          <li><strong>You have an older iPhone or an older iOS, or you want to manage many cards in one place:</strong> use <a href="#app">way 4</a>.</li>
+        </ul>
+        <p>To see your iOS version, open Settings, then tap General, then About.</p>
+
+        <h2 class="reveal" id="store">1. Use the store’s app or website</h2>
+        <p>This is the best way when the store offers it, because the pass comes from the store itself.</p>
+        <ol>
+          <li>Open the store’s app, or the email or message that has your card.</li>
+          <li>Find your loyalty or rewards card. It is often under Account or Rewards.</li>
+          <li>Tap <strong>Add to Apple Wallet</strong>.</li>
+          <li>Follow the steps on the screen. If you see <strong>Add</strong> in the top right corner, tap it.</li>
+        </ol>
+        <p>No button? The store may not support Apple Wallet. Try one of the next ways.</p>
+
+        <h2 class="reveal" id="photo">2. Take a photo of the card</h2>
+        <p>You need iOS 27 and an iPhone that supports Apple Intelligence: an iPhone 15 Pro, any iPhone 16, or a later model. Visual intelligence must be on. This way is not available in every language or region.</p>
+        <ol>
+          <li>Open the Camera app.</li>
+          <li>Take a clear photo of the barcode or QR code on your card.</li>
+          <li>Tap <strong>Add Pass to Wallet</strong>.</li>
+          <li>Check the details, then save the pass.</li>
+        </ol>
+        <p>A photo you already have works too. Open it in the Photos app, swipe up on it, and tap <strong>Add Pass to Wallet</strong>. The same button appears when you take a screenshot of a barcode.</p>
+
+        <h2 class="reveal" id="manual">3. Make a pass by hand in the Wallet app</h2>
+        <p>You need iOS 27.</p>
+        <ol>
+          <li>Open the Wallet app.</li>
+          <li>Tap the Add Card button, then tap <strong>Create a Pass</strong>.</li>
+          <li>Tap <strong>Create Pass Manually</strong>, then choose the <strong>Membership</strong> template.</li>
+          <li>Tap each field to type your details.</li>
+          <li>Tap the checkmark to save the pass.</li>
+        </ol>
+        <p>Before you leave the card at home, open the pass and make sure it shows what the store needs to scan.</p>
+
+        <h2 class="reveal" id="app">4. Scan the card with an app</h2>
+        <p>Some apps scan your card and make the Apple Wallet pass for you. We make one of them, <strong>Rewards Card Wallet</strong>. It works on iOS 17 and later, so you do not need a new iPhone.</p>
+        <ol>
+          <li>Install Rewards Card Wallet from the App Store.</li>
+          <li>Tap the <strong>+</strong> button on the main screen.</li>
+          <li>Scan the barcode with your camera, or type the card details.</li>
+          <li>Open the card and tap <strong>Add to Apple Wallet</strong>.</li>
+        </ol>
+        <p>The pass has your card’s barcode, color and icon. The app is free for up to 5 cards. A one-time purchase unlocks unlimited cards, with no subscription. Read our <a href="privacy-policy.html">Privacy Policy</a> to see what we store and how we protect it.</p>
+        <a class="app-store-badge" href="https://apps.apple.com/us/app/rewards-card-wallet/id6759362342" target="_blank" rel="noopener noreferrer" aria-label="Download Rewards Card Wallet on the App Store">
+          <img src="../assets/images/download-on-the-app-store.svg" alt="Download on the App Store" height="48">
+        </a>
+        <p><strong>Do you need our app?</strong> Maybe not. If you have a few cards and way 1 or way 2 works for you, Apple Wallet alone is enough. Our app helps when your iPhone cannot use way 2, or when you want to search, sort and archive many cards.</p>
+
+        <h2 class="reveal">How to use the card at the store</h2>
+        <ol>
+          <li>Double-click the side button. On an iPhone with a Home button, double-click the Home button.</li>
+          <li>Use Face ID, Touch ID or your passcode if your iPhone asks.</li>
+          <li>Tap your default payment card to see your other cards, then tap your loyalty card.</li>
+          <li>Show the barcode to the cashier or the scanner.</li>
+        </ol>
+
+        <h2 class="reveal">If something does not work</h2>
+        <h3>The store has no “Add to Apple Wallet” button</h3>
+        <p>Ask the store if it supports Apple Wallet. If it does not, use way 2, 3 or 4.</p>
+        <h3>The scanner does not read the barcode</h3>
+        <p>Turn up the brightness of your screen and try again. Then ask the cashier to type the number. Keep the plastic card until the pass has worked once.</p>
+        <h3>The barcode stopped working</h3>
+        <p>Some stores use codes that change after a short time. A photo of that kind of code will not keep working. Use the store’s own app for those cards.</p>
+        <h3>The store does not accept the pass</h3>
+        <p>A pass that you make yourself does not come from the store, so a store can refuse it. Keep the original card for those places.</p>
+
+        <h2 class="reveal">Sources</h2>
+        <ul>
+          <li><a href="https://support.apple.com/en-us/HT204003">Apple: Add, use, and share tickets and passes in Apple Wallet</a></li>
+          <li><a href="https://support.apple.com/en-us/127821">Apple: Create a pass using Siri Mode in Apple Wallet</a></li>
+          <li><a href="https://support.apple.com/guide/iphone/create-passes-el8l5r9jnhyv/ios">Apple: Create passes in Wallet on iPhone</a></li>
+        </ul>
+        <p>Questions? Write to us at <a href="mailto:support@eboxr.com">support@eboxr.com</a>.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ======================== FOOTER (persistent, slim) ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <a class="brand" href="../index.html" aria-label="eBoxr home">
+          <span class="brand-mark" aria-hidden="true">e</span>
+          <span class="brand-word">e<span>Boxr</span></span>
+        </a>
+
+        <p>© <span id="current-year">2026</span> eBoxr. All rights reserved.</p>
+
+        <a class="back-to-top" href="#" data-scroll-top>
+          Back to top
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m6 14 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/subpage.js?v=20260714"></script>
+</body>
+</html>
